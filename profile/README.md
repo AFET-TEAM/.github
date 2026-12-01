@@ -58,7 +58,9 @@ AFET-TEAM üyeleri haftalık raporlarını görüntüleyebilir ve düzenleyebili
 
 
 
-## 📊 Aylık İstatistikler (Kasım 2026)
+
+
+## 📊 Aylık İstatistikler (Aralık 2026)
 
 
 ## 📈 Yıllık İstatistikler (2026)
