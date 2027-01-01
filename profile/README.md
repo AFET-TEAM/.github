@@ -65,29 +65,5 @@ AFET-TEAM üyeleri haftalık raporlarını görüntüleyebilir ve düzenleyebili
 ## 📊 Aylık İstatistikler (Ocak 2027)
 
 
-## 📈 Yıllık İstatistikler (2026)
-
-### 🏆 En Çok PR Gönderen Geliştiriciler
-
-| Sıra | Geliştirici | PR Sayısı |
-|------|-------------|----------|
-| 🥇 1 | [@waroi](https://github.com/waroi) | 39 |
-| 🥈 2 | [@Bugra034](https://github.com/Bugra034) | 16 |
-| 🥉 3 | [@erkantokmak](https://github.com/erkantokmak) | 13 |
-|    4 | [@yunusorak](https://github.com/yunusorak) | 6 |
-
-### 💻 En Çok Geliştirme Yapan Geliştiriciler
-
-| Sıra | Geliştirici | Commit Sayısı |
-|------|-------------|---------------|
-| 🥇 1 | [@waroi](https://github.com/waroi) | 59 |
-| 🥈 2 | [@Onur-Ardic](https://github.com/Onur-Ardic) | 41 |
-| 🥉 3 | [@google-labs-jules[bot]](https://github.com/google-labs-jules[bot]) | 38 |
-|    4 | [@erkantokmak](https://github.com/erkantokmak) | 19 |
-|    5 | [@tarikyesilcimenn](https://github.com/tarikyesilcimenn) | 9 |
-|    6 | [@yunusorak](https://github.com/yunusorak) | 8 |
-|    7 | [@fatihdonmezdev](https://github.com/fatihdonmezdev) | 2 |
-|    8 | [@TCNDOGRUL](https://github.com/TCNDOGRUL) | 1 |
-|    9 | [@yunusatmosware](https://github.com/yunusatmosware) | 1 |
-|    10 | [@safaksenoleem](https://github.com/safaksenoleem) | 1 |
+## 📈 Yıllık İstatistikler (2027)
 
